@@ -1,5 +1,5 @@
 {
   "date": "2026-12-02",
-  "topic": "API Design Best Practices",
-  "text": "When designing REST APIs, it is important to follow some best practices to make your API easy to use and maintain. First, use clear and meaningful endpoints that represent resources, such as /users or /orders. Second, always return the correct HTTP status codes, like 200 for success and 404 when something is not found. Third, write good documentation so that other developers can understand how to use your API quickly. Finally, use versioning, for example /v1/users, so that future changes do not break existing applications. Following these simple rules will help you build reliable and professional APIs."
+  "topic": "Debugging Strategies",
+  "text": "Debugging is an essential skill for any programmer. When you find that your program is not working correctly, the first step is identifying bugs by understanding what the code is supposed to do and where it goes wrong. Good debugging tools, such as breakpoints and stack traces, help you inspect your program while it runs. It is also important to take a systematic approach: change one thing at a time and test after each change, so you always know what caused the problem. Finally, logging is a simple but powerful technique. Adding log messages to your code helps you track what happens and find errors more easily."
 }
