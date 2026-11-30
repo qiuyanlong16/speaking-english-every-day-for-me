@@ -1,5 +1,5 @@
 {
   "date": "2026-11-30",
-  "topic": "Understanding Git Branching",
-  "text": "Git branching is an important part of version control. When developers work on new features, they create feature branches so that their changes do not affect the main code. Once the work is finished, they can merge the branch back into the main project. Before merging, teams often open pull requests, which allow other developers to review the code and discuss any problems. This workflow keeps the project organised and reduces mistakes. It also lets several people work at the same time without causing conflicts. By using branches, merging, and pull requests together, teams can manage their code more safely and effectively."
+  "topic": "The Importance of Code Reviews",
+  "text": "Code reviews are an important part of software development. When developers review each other's code, they can catch bugs early, before the software is released. This saves time and money because fixing problems later is much harder. Code reviews also support knowledge sharing, as team members learn from each other and understand different parts of the project. In addition, regular reviews help maintain team quality by keeping the code clean and consistent. Everyone benefits when the whole team follows the same standards. For these reasons, code reviews should be a normal habit in every development team, not an optional extra step."
 }

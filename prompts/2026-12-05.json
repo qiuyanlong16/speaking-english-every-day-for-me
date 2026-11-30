@@ -1,5 +1,5 @@
 {
   "date": "2026-12-05",
-  "topic": "Continuous Integration",
-  "text": "Continuous integration (CI) is a practice in software development where developers regularly combine their code changes into a shared repository. Each time code is added, automated builds start immediately, so the team does not need to build the software by hand. During these builds, running tests is a key step. Automated tests check whether the new code works correctly and whether it breaks anything else. By catching issues early, teams can fix problems before they become serious. CI pipelines organise these steps—building, testing, and reporting results—into a clear and repeatable process that helps teams work faster and more reliably."
+  "topic": "The Role of Testing",
+  "text": "Testing plays a key role in software development. Unit tests check small parts of code, like individual functions, to make sure they work correctly. Integration tests go further by testing how different parts of a system work together. Many developers use test-driven development, where they write tests before writing the actual code. This approach helps catch problems early and keeps the design simple. The main benefit of testing is confidence. When tests pass, developers feel safe making changes, because they know if something breaks, the tests will tell them. Good testing saves time and leads to more reliable software."
 }

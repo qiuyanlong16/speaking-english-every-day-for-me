@@ -1,5 +1,5 @@
 {
   "date": "2026-12-07",
-  "topic": "Understanding Databases",
-  "text": "Databases are organised systems for storing and managing information. There are two main types: SQL and NoSQL. SQL databases store data in tables, which look like spreadsheets with rows and columns. To get information from them, you write queries using a special language. NoSQL databases are more flexible and are useful for large amounts of unstructured data. Good data modelling helps you plan how your data connects before you build anything. Finally, indexes make searches much faster, like an index at the back of a book. Understanding these basics helps you choose the right database for your needs."
+  "topic": "Code Refactoring",
+  "text": "Code refactoring is the process of improving the structure of existing code without changing what it does. Developers often rewrite messy sections to make them cleaner and easier to understand. The main goal is to increase readability, so that other programmers can read and maintain the code more easily. Refactoring also helps reduce technical debt, which builds up when quick fixes are used instead of proper solutions. By regularly cleaning up the code, teams can avoid bigger problems in the future. Remember, if the behavior of the program changes, it is not refactoring. Good refactoring makes software healthier and saves time later."
 }
