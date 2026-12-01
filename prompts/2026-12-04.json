@@ -1,5 +1,5 @@
 {
   "date": "2026-12-04",
-  "topic": "API Design Best Practices",
-  "text": "Designing a good API is important for building reliable software. REST APIs use clear endpoints that represent resources, such as /users or /orders. Each endpoint should return the correct status codes, like 200 for success or 404 when something is not found. Good documentation helps other developers understand how to use your API without confusion. Versioning is also essential, because it allows you to improve your API without breaking existing applications. By following these best practices, you make your API easier to use, maintain, and grow over time."
+  "topic": "Debugging Strategies",
+  "text": "Debugging is an important skill for every programmer. When a program does not work correctly, the first step is identifying bugs by reading error messages and testing different parts of the code. Developers often use debugging tools, such as breakpoints and step-by-step execution, to find where problems happen. A systematic approach is essential: check one thing at a time, change only small pieces of code, and test again after each change. Logging is also very useful, because log messages record what the program is doing and help you understand errors later. By combining these strategies, you can solve problems faster and become a more confident programmer."
 }
