@@ -1,5 +1,5 @@
 {
   "date": "2026-12-20",
-  "topic": "AI and Creativity",
-  "text": "AI is changing how we think about creativity. Today, AI tools can create art, compose music, and even write stories. These programs learn from huge amounts of data and then produce something new. However, there is an important difference between human and machine creativity. Humans create from emotions, personal experiences, and imagination. AI, on the other hand, follows patterns it has learned. It cannot truly feel or understand what it makes. Some people worry that AI will replace artists, but others believe it is simply a helpful tool. In the end, AI may support human creativity rather than replace it."
+  "topic": "Natural Language Processing",
+  "text": "Natural Language Processing, or NLP, is a part of artificial intelligence that helps computers understand human language. One important area is text understanding, which allows machines to read and make sense of written words. NLP also makes translation possible, so people can communicate across different languages more easily. Another useful feature is sentiment analysis, where computers can tell whether a piece of text is positive, negative, or neutral. This helps companies understand how customers feel about their products. Chatbots are another common example of NLP in action. They can answer questions and have simple conversations with users, making everyday tasks faster and more convenient."
 }
