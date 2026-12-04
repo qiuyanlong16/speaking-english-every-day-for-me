@@ -1,5 +1,5 @@
 {
   "date": "2026-12-13",
-  "topic": "Security in Web Development",
-  "text": "Security is a crucial part of web development that every developer should take seriously. First, websites should always use HTTPS to encrypt data between the user and the server, protecting sensitive information from attackers. Second, strong authentication systems, such as complex passwords and two-factor authentication, help ensure that only authorised users can access accounts. Third, developers must validate all user input to prevent malicious code from being processed by the application. Common vulnerabilities like SQL injection, cross-site scripting, and weak access controls are often caused by poor input handling or misconfiguration. By addressing these basic security measures, developers can build safer and more trustworthy web applications."
+  "topic": "Working with APIs",
+  "text": "Working with APIs is an essential skill for modern developers. Most APIs use HTTP requests to send and receive data, and the responses usually come back in JSON format, which is easy to read and parse. Before you can access an API, you often need authentication, such as an API key or token, to prove your identity. It is also important to respect rate limits, which restrict how many requests you can make within a certain time. Finally, good error handling helps you deal with problems like failed requests or invalid responses, so your application stays reliable and user-friendly."
 }

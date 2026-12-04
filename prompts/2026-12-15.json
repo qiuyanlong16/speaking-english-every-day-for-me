@@ -1,5 +1,5 @@
 {
   "date": "2026-12-15",
-  "topic": "Large Language Models",
-  "text": "Large language models, or LLMs, are computer programs that can understand and produce human language. They work by predicting the next word in a sentence, based on patterns learned from huge amounts of training data, such as books, websites and articles. Users can improve results through prompt engineering, which means writing clear and specific instructions. LLMs are good at tasks like summarizing texts, translating languages and answering questions. However, they also have limits. They sometimes give wrong information, cannot truly understand meaning, and may reflect biases found in their training data."
+  "topic": "Security in Web Development",
+  "text": "Security is an essential part of web development. First, websites should use HTTPS to protect data as it travels between the user and the server. Second, strong authentication helps ensure that only the right people can access accounts and sensitive information. Third, developers must always validate user input to prevent attacks such as SQL injection and cross-site scripting. Common vulnerabilities like these are often listed by security organisations, so it is wise to check your code regularly. By combining HTTPS, careful authentication and proper input validation, developers can build safer websites and protect their users from many everyday threats."
 }

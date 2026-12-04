@@ -1,5 +1,5 @@
 {
   "date": "2026-12-19",
-  "topic": "Computer Vision",
-  "text": "Computer vision is a fascinating area of artificial intelligence that helps computers understand and analyse images. One important part of this technology is image recognition, which allows a computer to identify what is shown in a picture, such as a person, an animal, or an object. Another key feature is object detection, which helps a computer find and locate specific items within an image or video. Computer vision has many useful applications in our daily lives. For example, it is used in security cameras, medical imaging, and smartphone apps. It also plays a vital role in self-driving cars, helping them recognise roads, traffic signs, and pedestrians to drive safely."
+  "topic": "Machine Learning Basics",
+  "text": "Machine learning is a type of technology that helps computers learn from data without being told exactly what to do. One common approach is supervised learning, where a computer is given training data with correct answers so it can learn patterns. The computer uses this data to build models, which are like rules it can follow. After training, these models can make predictions about new information they have never seen before. For example, a model can predict whether an email is spam or not. The quality of these predictions is measured by accuracy, which shows how often the model is correct."
 }

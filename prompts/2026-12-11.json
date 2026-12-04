@@ -1,5 +1,5 @@
 {
   "date": "2026-12-11",
-  "topic": "Working with APIs",
-  "text": "Working with APIs is an important skill for modern developers. An API allows two programs to communicate with each other. Most APIs work through HTTP requests, such as GET to receive data or POST to send it. The information usually comes back in JSON format, which is easy to read and use. Before you can access an API, you often need authentication, for example an API key, to prove who you are. You should also respect rate limits, which control how many requests you can make in a certain time. Finally, always add error handling to your code, because problems like slow connections or wrong requests can happen at any time."
+  "topic": "Code Refactoring",
+  "text": "Code refactoring is the process of improving the structure of existing code without changing what it does. Developers often refactor to make their code easier to read and understand. This is important because clear code helps teams work faster and make fewer mistakes. Refactoring also helps reduce technical debt, which builds up when quick fixes are used instead of proper solutions. By cleaning up the code regularly, programmers keep their projects healthy and easier to maintain over time. In short, refactoring makes software better on the inside while keeping it working exactly the same on the outside."
 }

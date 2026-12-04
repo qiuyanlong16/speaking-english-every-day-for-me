@@ -1,5 +1,5 @@
 {
   "date": "2026-12-05",
-  "topic": "Debugging Strategies",
-  "text": "Debugging is an important skill for every programmer. When a program does not work correctly, the first step is identifying bugs. You need to find where the problem comes from and understand why it happens. Debugging tools, such as breakpoints and step-by-step execution, can help you examine your code closely. It is also wise to follow a systematic approach: test one part at a time, change only one thing, and check the result before moving on. Logging is another useful strategy. By adding log messages to your code, you can track what the program is doing and spot errors more easily. With patience and good habits, debugging becomes much less frustrating."
+  "topic": "Understanding Git Branching",
+  "text": "Git branching is an important part of any version control workflow. A branch lets you work on new features without affecting the main code. Developers often create feature branches to build and test changes safely. When the work is finished, they merge the branch back into the main project. Before merging, teams usually open pull requests so others can review the code and suggest improvements. This process keeps the project organized and reduces mistakes. By using branches, merging, and pull requests together, teams can collaborate more easily and keep their code clean and stable."
 }

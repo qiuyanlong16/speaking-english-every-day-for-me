@@ -1,5 +1,5 @@
 {
   "date": "2026-12-25",
-  "topic": "Risk Management",
-  "text": "Risk management is the process of identifying, assessing, and controlling threats to an organization. The first step is identifying potential risks, which can come from financial uncertainty, legal issues, or natural disasters. Once risks are identified, mitigation strategies are developed to reduce their impact. For example, a company might buy insurance or train employees to handle emergencies. A contingency plan is also essential; it provides a backup course of action if the original plan fails. Finally, monitoring is crucial because risks change over time. Regular reviews help ensure that strategies remain effective and that new risks are addressed promptly. Good risk management protects resources and helps organizations achieve their goals."
+  "topic": "Agile Methodology",
+  "text": "Agile methodology is a modern way of managing projects, especially in software development. Instead of planning everything at the start, teams work in short cycles called sprints, usually lasting two to four weeks. Before each sprint, the team chooses tasks from a backlog, which is a prioritized list of user stories describing what users need. Every day, team members hold short meetings called standups to share progress and discuss problems. This iterative development approach allows teams to review their work regularly, adapt to changes quickly, and deliver useful results step by step. As a result, Agile helps teams stay flexible, improve communication, and respond better to customer needs."
 }

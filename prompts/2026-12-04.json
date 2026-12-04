@@ -1,5 +1,5 @@
 {
   "date": "2026-12-04",
-  "topic": "Writing Clean Code",
-  "text": "Writing clean code is an important skill for every programmer. Clean code is easy to read and understand, which saves time for everyone who works with it. One key habit is following naming conventions: use clear, descriptive names for variables and functions so their purpose is obvious. Another idea is to keep functions small and focused on a single task. This makes your code simpler to test and reuse. Finally, clean code is easier to maintain. When problems appear, well-organised code helps you find and fix them quickly. In short, writing clean code takes extra effort at first, but it pays off in the long run."
+  "topic": "The Importance of Code Reviews",
+  "text": "Code reviews are an important part of software development. When developers review each other's code, they can catch bugs early, before the code goes into production. This saves time and money, because fixing problems later is much harder. Code reviews also encourage knowledge sharing within the team. Developers learn from each other's ideas and coding styles, which helps everyone improve. In addition, regular reviews improve team quality, because the whole team takes responsibility for the code. As a result, the final product is more reliable and easier to maintain. For these reasons, every development team should make code reviews a normal habit."
 }

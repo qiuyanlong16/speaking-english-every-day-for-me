@@ -1,5 +1,5 @@
 {
   "date": "2026-12-22",
-  "topic": "The Future of AI",
-  "text": "The future of AI is both exciting and uncertain. Today's AI is \"narrow\" — it can do one task well, like translate languages or recommend films. Many researchers are now working on artificial general intelligence (AGI), a system that could learn and think like a human across many different tasks. AGI could bring great benefits: faster medical research, better education, and solutions to climate problems. However, experts also warn about serious risks, such as job losses, misuse by criminals, or systems we cannot control. Timeline predictions vary widely. Some say AGI is ten years away; others believe it is still decades off. Most agree that careful regulation will matter."
+  "topic": "Natural Language Processing",
+  "text": "Natural Language Processing, or NLP, is a part of artificial intelligence that helps computers understand human language. One important area is text understanding, which allows machines to find meaning in written words. NLP also makes translation possible, so people can communicate across different languages more easily. Another useful example is sentiment analysis, where computers study text to discover whether people feel positive, negative, or neutral about something. Chatbots are also powered by NLP, and they help customers by answering questions automatically. Thanks to these tools, computers can now work with language in ways that were impossible before."
 }

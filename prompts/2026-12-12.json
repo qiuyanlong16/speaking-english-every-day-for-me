@@ -1,5 +1,5 @@
 {
   "date": "2026-12-12",
-  "topic": "Mobile App Development",
-  "text": "Mobile app development is an exciting field with many important decisions. First, developers must focus on responsive design, which means the app should look and work well on different screen sizes. Next, they need to choose between native and cross-platform development. Native apps are built for one system, while cross-platform apps work on several platforms at once. After the app is ready, developers publish it on app stores like Google Play or the App Store, where users can download it. Finally, performance matters a lot. A fast, smooth app keeps users happy, so developers must test carefully and fix problems before release."
+  "topic": "Understanding Databases",
+  "text": "Understanding databases is essential for anyone working with data. There are two main types: SQL and NoSQL. SQL databases store information in tables, which are organised rows and columns, much like a spreadsheet. To find or change data, you use queries written in a language called SQL. NoSQL databases are more flexible and store data differently, which suits certain modern applications. Data modelling is the process of planning how your data is structured before you build anything. Finally, indexes help databases find information quickly, just like an index in a book. Good design makes your database fast and reliable."
 }

@@ -1,5 +1,5 @@
 {
   "date": "2026-12-20",
-  "topic": "Natural Language Processing",
-  "text": "Natural Language Processing, or NLP, is a part of artificial intelligence that helps computers understand human language. One important area is text understanding, which allows machines to read and make sense of written words. NLP also makes translation possible, so people can communicate across different languages more easily. Another useful feature is sentiment analysis, where computers can tell whether a piece of text is positive, negative, or neutral. This helps companies understand how customers feel about their products. Chatbots are another common example of NLP in action. They can answer questions and have simple conversations with users, making everyday tasks faster and more convenient."
+  "topic": "Ethics in AI",
+  "text": "Ethics in AI is an important topic today. As artificial intelligence becomes part of our daily lives, we must think about how it affects people. One major concern is bias, because AI systems can learn unfair patterns from the data they are trained on. This can lead to unfair treatment of certain groups, so fairness must always be considered. Privacy is another key issue, since AI often collects and uses personal information. Companies should protect this data carefully. Transparency is also essential: people have the right to understand how AI makes decisions that affect them. Finally, responsible AI development means building systems that are safe, honest, and helpful for everyone in society."
 }

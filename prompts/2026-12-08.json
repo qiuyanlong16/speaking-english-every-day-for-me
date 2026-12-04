@@ -1,5 +1,5 @@
 {
   "date": "2026-12-08",
-  "topic": "Continuous Integration",
-  "text": "Continuous Integration (CI) is a practice where developers regularly add their code to a shared repository. Each time code is added, automated builds start immediately. These builds compile the code and run tests to check that everything works correctly. The main goal is catching issues early, before they become bigger problems. CI pipelines help organise this process: they automatically build, test, and report results. When a test fails, the team knows right away and can fix the problem quickly. This saves time and makes the software more reliable. Many teams now depend on CI because it helps them deliver better software faster."
+  "topic": "API Design Best Practices",
+  "text": "When you design a REST API, clear structure matters. Start by choosing simple, meaningful endpoints, such as /users or /orders/42, so developers can guess what each URL does. Always return the correct status codes: 200 for success, 201 when something is created, 400 for bad requests, and 404 when a resource is missing. Good documentation is just as important, because it explains how each endpoint works and shows example requests and responses. Finally, plan for versioning from the beginning, for example with /v1/ in the path. This way, you can improve your API without breaking existing applications that already depend on it."
 }

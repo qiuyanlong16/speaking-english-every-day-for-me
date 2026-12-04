@@ -1,5 +1,5 @@
 {
   "date": "2026-12-14",
-  "topic": "What Is Artificial Intelligence",
-  "text": "Artificial intelligence, or AI, is the ability of computers to perform tasks that normally require human intelligence, such as understanding language or making decisions. Machine learning is a key part of AI: instead of following fixed rules, computers learn from data and improve with experience. Deep learning, a more advanced form, uses large artificial neural networks to recognise patterns in images, sound, and text. We use AI every day without noticing it — for example, when a search engine suggests results, a phone unlocks with your face, or a streaming service recommends a film. AI is already part of modern life, and it will continue to shape the future."
+  "topic": "Mobile App Development",
+  "text": "Mobile app development is an exciting field that combines creativity and technical skills. One important aspect is responsive design, which ensures that an app works well on different screen sizes and devices. Developers must also choose between native and cross-platform development. Native apps are built for one platform, while cross-platform apps work on several platforms at once. After development, apps are usually published on app stores, such as Google Play or the App Store, where users can download them. Finally, performance is a key factor, because users expect apps to be fast, smooth, and reliable. Good performance keeps users happy and helps an app succeed."
 }

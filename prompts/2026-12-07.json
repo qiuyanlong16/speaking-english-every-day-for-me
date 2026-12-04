@@ -1,5 +1,5 @@
 {
   "date": "2026-12-07",
-  "topic": "The Role of Testing",
-  "text": "Testing plays an essential role in software development. Unit tests check small parts of code, like individual functions, to make sure they work correctly. Integration tests go further by testing how different parts of a system work together. Many developers also use test-driven development, where they write tests before writing the actual code. This approach helps them think carefully about what the code should do. Good testing gives developers confidence. When they change or add code, they know that tests will catch mistakes early. As a result, teams can release software faster and with fewer problems, which makes both developers and users happier."
+  "topic": "Debugging Strategies",
+  "text": "Debugging is an essential skill for every programmer. When a program does not work correctly, the first step is identifying bugs by reading error messages and observing unexpected behaviour. Good debugging tools, such as breakpoints and step-by-step execution, help you find exactly where the problem occurs. It is important to follow a systematic approach: reproduce the bug, isolate the faulty code, form a hypothesis, and test it carefully. Instead of guessing, change one thing at a time. Logging is also extremely useful because log messages record what the program was doing before it failed. With patience and these strategies, most bugs can be found and fixed efficiently."
 }
