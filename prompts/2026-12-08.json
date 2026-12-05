@@ -1,5 +1,5 @@
 {
   "date": "2026-12-08",
-  "topic": "API Design Best Practices",
-  "text": "When you design a REST API, clear structure matters. Start by choosing simple, meaningful endpoints, such as /users or /orders/42, so developers can guess what each URL does. Always return the correct status codes: 200 for success, 201 when something is created, 400 for bad requests, and 404 when a resource is missing. Good documentation is just as important, because it explains how each endpoint works and shows example requests and responses. Finally, plan for versioning from the beginning, for example with /v1/ in the path. This way, you can improve your API without breaking existing applications that already depend on it."
+  "topic": "Debugging Strategies",
+  "text": "Debugging is an important skill for every programmer. When a program does not work correctly, the first step is identifying bugs. You need to find out where the problem comes from and what causes it. Good debugging tools, such as debuggers and error messages, can help you locate issues quickly. However, tools alone are not enough. A systematic approach is also necessary: check your code step by step, test one part at a time, and change only one thing before testing again. In addition, logging is very useful because it records what the program does and helps you understand where things go wrong. With patience and these strategies, you can solve most problems."
 }
