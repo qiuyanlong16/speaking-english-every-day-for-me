@@ -1,5 +1,5 @@
 {
   "date": "2026-12-16",
-  "topic": "Security in Web Development",
-  "text": "Security is a crucial part of web development that every developer should understand. First, websites should always use HTTPS to encrypt data between the browser and the server, protecting sensitive information from attackers. Second, strong authentication systems help ensure that only authorized users can access protected areas. Third, developers must validate all user input to prevent common vulnerabilities such as SQL injection and cross-site scripting. These attacks often happen when applications trust data without checking it. By following these basic practices, developers can build safer websites and reduce the risk of serious security problems."
+  "topic": "Mobile App Development",
+  "text": "Mobile app development involves creating software for phones and tablets. A key focus is responsive design, which ensures an app looks good and works well on different screen sizes. Developers must also choose between native and cross-platform approaches. Native apps are built for one platform, offering strong performance and smooth user experience. Cross-platform apps work on several platforms at once, saving time and money but sometimes with weaker performance. After development, apps are published through app stores like Google Play or the App Store, where users can download them. Good performance is essential, as slow or buggy apps are quickly deleted."
 }

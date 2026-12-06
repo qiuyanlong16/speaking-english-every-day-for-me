@@ -1,5 +1,5 @@
 {
   "date": "2026-12-26",
-  "topic": "Agile Methodology",
-  "text": "Agile methodology is a popular way of managing projects, especially in software development. Instead of planning everything at the start, teams work in short cycles called sprints, usually lasting two to four weeks. Before each sprint, the team chooses tasks from a prioritized list called the backlog, which is often written as user stories describing what users need. Every day, team members hold short meetings called standups to share progress and discuss problems. This iterative development approach allows teams to deliver working results quickly and improve them based on feedback, making projects more flexible and easier to adapt to change."
+  "topic": "The Future of AI",
+  "text": "The future of AI is both exciting and uncertain. Today's AI is \"narrow\" – it can do specific tasks well but cannot think generally. The next big step is AGI, or Artificial General Intelligence: machines that can understand and learn any task a human can. This could bring huge benefits, such as faster medical research, better education, and solutions to climate change. However, there are also serious risks, including job losses, misuse by criminals, and the difficulty of controlling systems smarter than us. Experts disagree about the timeline. Some predict AGI within ten to twenty years, while others believe it is much further away – or may never happen at all."
 }

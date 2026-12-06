@@ -1,5 +1,5 @@
 {
   "date": "2026-12-09",
-  "topic": "API Design Best Practices",
-  "text": "When you design a REST API, clear and simple endpoints are very important. Each endpoint should represent one resource, such as a user or an order. You should always return the correct HTTP status codes so that clients understand what happened. For example, use 404 when a resource is not found and 201 when something is created. Good documentation helps other developers use your API without confusion. It should explain every endpoint, its parameters, and possible responses. Finally, versioning keeps your API stable when changes are needed. Adding a version number, like /v1/, means older applications can keep working while new features are added safely."
+  "topic": "Debugging Strategies",
+  "text": "Debugging is an important skill for every programmer. When a program does not work correctly, the first step is identifying bugs. You need to find out where and why the problem happens. Good debugging tools, such as breakpoints and debuggers, help you examine your code step by step. However, a systematic approach matters even more. Instead of guessing, you should test one part of the code at a time and check the results. Logging is also very useful. By adding log messages to your code, you can see what the program is doing and spot where things go wrong. With patience and the right methods, most bugs can be fixed quickly."
 }
