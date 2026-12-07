@@ -1,5 +1,5 @@
 {
   "date": "2026-12-23",
-  "topic": "Computer Vision",
-  "text": "Computer vision is a type of technology that helps computers understand images and videos. One important part of it is image recognition, which allows a computer to identify what is in a picture, such as a person, an animal or a place. Another key part is object detection, which helps a computer find and locate objects within an image. Computer vision has many applications in our daily lives. For example, it is used in self-driving cars to help them see the road, recognise traffic signs and avoid accidents. It is also used in security cameras, medical imaging and mobile phones. As technology improves, computer vision will become even more useful in the future."
+  "topic": "Ethics in AI",
+  "text": "Ethics in AI is an important topic today. AI systems can be very useful, but they can also cause problems if we are not careful. One key issue is bias. If the data used to train AI is unfair, the system may treat some groups of people badly. Fairness means making sure AI works well for everyone. Privacy is also important, because AI often needs personal data, and this data must be protected. Transparency means people should understand how AI makes decisions. Finally, responsible AI development involves companies, governments, and users working together to build technology that is safe, honest, and good for society."
 }
