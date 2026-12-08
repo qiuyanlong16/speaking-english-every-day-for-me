@@ -1,5 +1,5 @@
 {
   "date": "2026-12-08",
-  "topic": "Understanding Git Branching",
-  "text": "Understanding Git branching is an essential skill for modern software development. A branch lets you work on new features without affecting the main code. Developers often create feature branches to experiment safely and keep changes separate. When the work is ready, merging combines it back into the main branch. Before merging, teams usually open pull requests so others can review the code and discuss improvements. This creates a clear version control workflow where everyone can track changes, avoid conflicts, and collaborate smoothly. By using branches, merging, and pull requests together, teams keep their projects organized and reduce the risk of breaking working code."
+  "topic": "The Importance of Code Reviews",
+  "text": "Code reviews are an essential part of modern software development. When developers review each other's code before it is merged, they can catch bugs early, which saves time and money later. Code reviews also support knowledge sharing, because team members learn different approaches and understand parts of the project they might not work on themselves. In addition, regular reviews help maintain team quality by keeping the code clean and consistent. Although some developers see reviews as extra work, they are a valuable habit that improves both the product and the whole team."
 }

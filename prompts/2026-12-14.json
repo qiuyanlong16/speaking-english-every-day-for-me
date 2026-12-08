@@ -1,5 +1,5 @@
 {
   "date": "2026-12-14",
-  "topic": "Code Refactoring",
-  "text": "Code refactoring is the process of improving the structure of existing code without changing what it does. Developers often refactor to make their code easier to read and understand. This is important because clear code is simpler to maintain and update. Refactoring also helps reduce technical debt, which builds up when quick fixes and poor design choices pile up over time. By cleaning up the code regularly, teams can avoid bigger problems later. Good refactoring keeps the program's behavior the same while making the code cleaner and more efficient for everyone who works with it."
+  "topic": "Continuous Integration",
+  "text": "Continuous Integration (CI) is a common practice in modern software development. It means that developers regularly add their code changes to a shared project. Every time someone makes a change, automated builds start immediately. These builds check that the new code works together with the existing code. During the build process, the system also runs tests to make sure nothing is broken. This helps teams catch issues early, before they become serious problems. CI pipelines organise all these steps, from building to testing, and give fast feedback to developers. As a result, teams can fix bugs quickly and release software more reliably."
 }
