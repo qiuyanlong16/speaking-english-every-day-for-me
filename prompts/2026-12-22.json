@@ -1,5 +1,5 @@
 {
   "date": "2026-12-22",
-  "topic": "Large Language Models",
-  "text": "Large language models, or LLMs, are computer programs that can understand and produce human language. They work by predicting the next word in a sentence, based on patterns learned from huge amounts of training data, such as books, websites and articles. Users communicate with them through prompts, and prompt engineering means writing clear instructions to get better results. LLMs are good at tasks like summarizing, translating and answering questions. However, they have limits. They can make mistakes, give outdated information, or produce text that sounds correct but is false, so it is always wise to check their answers."
+  "topic": "What Is Artificial Intelligence",
+  "text": "Artificial intelligence, or AI, is a field of computer science that focuses on creating machines able to perform tasks that normally require human intelligence. These tasks include learning, problem-solving, and understanding language. Machine learning is a key part of AI: instead of following fixed instructions, computers learn from data and improve over time. Deep learning, a more advanced form, uses artificial neural networks to handle very complex tasks such as image and speech recognition. Today AI is part of our daily lives. We use it in voice assistants, recommendations on streaming platforms, navigation apps, and even in medical diagnosis."
 }
