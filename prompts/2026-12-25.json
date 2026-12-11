@@ -1,5 +1,5 @@
 {
   "date": "2026-12-25",
-  "topic": "Machine Learning Basics",
-  "text": "Machine learning is a type of technology that allows computers to learn from data without being directly programmed. One common approach is supervised learning, where a computer learns from training data. This data includes examples with correct answers, so the computer can understand patterns. The computer uses this data to build models, which are like rules it creates to solve problems. Once a model is ready, it can make predictions about new information it has never seen before. The quality of these predictions is measured by accuracy, which shows how often the model is correct. Good training data usually leads to better models and higher accuracy."
+  "topic": "AI in the Workplace",
+  "text": "Artificial intelligence is quickly changing the modern workplace. Many companies now use automation to handle repetitive tasks, which allows employees to focus on more creative and interesting work. Productivity tools powered by AI, such as smart calendars and writing assistants, help workers save time and make fewer mistakes. Instead of replacing people, AI often supports human-AI collaboration, where machines handle data and humans make important decisions. However, these changes also affect jobs, and some roles may disappear while new ones appear. For this reason, workers need to learn new skills and stay flexible. In the future, success at work will depend on how well people and AI work together."
 }
