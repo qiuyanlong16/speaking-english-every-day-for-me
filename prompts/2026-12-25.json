@@ -1,5 +1,5 @@
 {
   "date": "2026-12-25",
-  "topic": "AI in the Workplace",
-  "text": "Artificial intelligence is quickly changing the modern workplace. Many companies now use automation to handle repetitive tasks, which allows employees to focus on more creative and interesting work. Productivity tools powered by AI, such as smart calendars and writing assistants, help workers save time and make fewer mistakes. Instead of replacing people, AI often supports human-AI collaboration, where machines handle data and humans make important decisions. However, these changes also affect jobs, and some roles may disappear while new ones appear. For this reason, workers need to learn new skills and stay flexible. In the future, success at work will depend on how well people and AI work together."
+  "topic": "Large Language Models",
+  "text": "Large language models, or LLMs, are computer programs that can understand and produce human language. They work by predicting the next word in a sentence, based on patterns learned from huge amounts of text. This training data includes books, websites, and articles, which helps the model learn grammar and general knowledge. Users can improve results through prompt engineering, which means writing clear and specific instructions. LLMs are good at summarising, translating, and answering questions. However, they have limits: they can make mistakes, sometimes invent false information, and their knowledge may be out of date."
 }
