@@ -1,5 +1,5 @@
 {
   "date": "2026-12-30",
-  "topic": "Natural Language Processing",
-  "text": "Natural Language Processing, or NLP, is a field of artificial intelligence that helps computers understand human language. One key idea is text understanding, which allows machines to read and make sense of written words. NLP also makes translation possible, so tools like Google Translate can change text from one language into another quickly. Another important use is sentiment analysis, where computers study text to find out if people feel positive, negative, or neutral about something. Finally, chatbots use NLP to communicate with people in a natural way, answering questions and giving helpful information. Thanks to NLP, our interaction with technology is becoming easier and more human-like every day."
+  "topic": "Computer Vision",
+  "text": "Computer vision is a field of artificial intelligence that helps computers understand images and videos. It allows machines to recognise faces, read text, and identify objects in pictures. One important task is object detection, which means finding and locating things in an image, such as people or cars. Computer vision has many useful applications in daily life. For example, it is used in security cameras, medical imaging, and shopping apps. It also plays a key role in self-driving cars, which need to detect pedestrians, traffic lights, and other vehicles to drive safely. Thanks to computer vision, machines can now \"see\" and react to the world around them."
 }

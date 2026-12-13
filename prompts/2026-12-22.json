@@ -1,5 +1,5 @@
 {
   "date": "2026-12-22",
-  "topic": "Mobile App Development",
-  "text": "Mobile app development is an exciting field with many important decisions. One key choice is between native and cross-platform development. Native apps are built for one platform and usually offer better performance, while cross-platform apps work on several platforms and can save time and money. Responsive design is also essential, because the app must look good on different screen sizes. After development, apps are published through app stores like Google Play or the App Store, where users can download them. However, performance matters a lot: a slow or buggy app will quickly lose users. Therefore, developers must test carefully and keep improving their apps after release."
+  "topic": "Working with APIs",
+  "text": "Working with APIs is an essential skill for modern developers. An API allows your application to communicate with another service by sending HTTP requests, such as GET or POST, to specific endpoints. Most APIs return data in JSON format, which is easy to read and parse. Before you can access an API, you usually need authentication, often through an API key or token, to prove your identity. It is also important to respect rate limits, which restrict how many requests you can make within a certain time. Finally, always include error handling in your code, because network problems and invalid responses can happen at any time."
 }
