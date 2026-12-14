@@ -1,5 +1,5 @@
 {
   "date": "2026-12-18",
-  "topic": "The Role of Testing",
-  "text": "Testing plays an important role in software development. Unit tests check small parts of the code, such as a single function, to make sure they work correctly. Integration tests go further and check how different parts of the system work together. Many developers use test-driven development, which means they write tests before writing the actual code. This approach helps them catch problems early and keeps the design simple. Good tests give developers confidence. When they change the code, they can quickly see if something breaks. Without tests, making changes becomes risky and stressful. In short, testing saves time and leads to better, more reliable software."
+  "topic": "API Design Best Practices",
+  "text": "When you design a REST API, clear endpoints are essential. Use simple, meaningful resource names such as /users or /orders, and avoid unnecessary complexity. Always return the correct HTTP status codes so clients understand what happened: 200 for success, 404 when a resource is missing, and 500 for server errors. Good documentation is equally important, because developers cannot use an API they do not understand. Finally, plan for versioning from the start, for example by including /v1/ in your URLs. This lets you improve the API without breaking existing clients."
 }

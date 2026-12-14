@@ -1,5 +1,5 @@
 {
   "date": "2027-01-04",
-  "topic": "Managing a Team",
-  "text": "Managing a team is a challenging but rewarding job. First, good communication is essential: a leader must listen carefully and share information clearly. Second, delegation helps the whole team, because when tasks are shared, everyone can use their strengths. Third, regular feedback supports improvement and shows people that their work matters. Motivation is also important, so managers should recognise effort and celebrate success. Finally, conflict resolution skills help solve disagreements before they grow. When a manager combines these skills, the team works better together and everyone feels valued."
+  "topic": "Agile Methodology",
+  "text": "Agile methodology is a popular way of managing projects, especially in software development. Instead of planning everything at the beginning, teams work in short cycles called sprints, usually lasting two to four weeks. Before each sprint, the team chooses tasks from a prioritized list known as the backlog. These tasks are often written as user stories, which describe what a user needs and why. During the sprint, the team holds daily standups — short meetings where members share progress and problems. After each sprint, they review the results and improve. This iterative development allows teams to adapt quickly to change and deliver useful products step by step."
 }

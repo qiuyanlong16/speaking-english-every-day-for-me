@@ -1,5 +1,5 @@
 {
   "date": "2026-12-31",
-  "topic": "Natural Language Processing",
-  "text": "Natural Language Processing, or NLP, is a part of artificial intelligence that helps computers understand human language. One of its main goals is text understanding, which allows machines to find meaning in written words. NLP is also used for translation, so people can read texts in different languages. Another useful application is sentiment analysis, which helps companies discover whether customers feel positive or negative about a product. Finally, chatbots use NLP to communicate with people in a natural way and answer their questions. Thanks to NLP, our daily interaction with technology is becoming easier and more natural."
+  "topic": "Computer Vision",
+  "text": "Computer vision is a branch of artificial intelligence that helps computers \"see\" and understand images. One important task is image recognition, where a computer learns to identify what is in a photo, such as a cat or a car. Another task is object detection, which not only recognises objects but also finds their exact position in the picture. These technologies have many useful applications in everyday life. For example, they help doctors examine medical scans and allow factories to check products for mistakes. Perhaps the most exciting application is in self-driving cars, which use cameras and computer vision to detect other vehicles, pedestrians, and road signs, making travel safer."
 }
