@@ -1,5 +1,5 @@
 {
   "date": "2027-01-01",
-  "topic": "Natural Language Processing",
-  "text": "Natural Language Processing, or NLP, is a field of technology that helps computers understand human language. One important part of NLP is text understanding, which allows machines to find meaning in written words. NLP is also used for translation, so people can communicate across different languages more easily. Another useful application is sentiment analysis, which helps companies discover whether customer reviews are positive or negative. In addition, chatbots use NLP to answer questions and have simple conversations with users. Thanks to NLP, technology is becoming better at communicating with people in a way that feels natural and helpful."
+  "topic": "Computer Vision",
+  "text": "Computer vision is a field of artificial intelligence that helps computers understand and interpret images and videos. One important part of computer vision is image recognition, which allows a computer to identify what is in a picture, such as a cat, a person, or a street sign. Another key idea is object detection, which goes further by finding where objects are located in an image. Computer vision has many useful applications in daily life, from medical imaging to security systems. Perhaps the most famous example is self-driving cars, which use cameras and computer vision to recognize roads, other vehicles, and pedestrians, helping them travel safely."
 }

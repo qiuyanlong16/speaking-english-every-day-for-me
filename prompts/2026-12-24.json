@@ -1,5 +1,5 @@
 {
   "date": "2026-12-24",
-  "topic": "Mobile App Development",
-  "text": "When developing a mobile app, responsive design is essential because users expect the interface to work well on different screen sizes. Developers must also decide between native and cross-platform approaches. Native apps are built separately for each platform and often offer the best performance, while cross-platform tools allow one codebase to run on multiple systems, saving time and money. After development, the app must be published on app stores, where it needs to meet strict guidelines and attract users through good descriptions and reviews. Finally, performance matters greatly: slow loading times or crashes quickly lead users to uninstall an app, so regular testing and updates are important for long-term success."
+  "topic": "Working with APIs",
+  "text": "Working with APIs is an important skill for modern developers. An API allows one program to communicate with another by sending HTTP requests, such as GET to retrieve data or POST to send information. Most APIs return data in JSON format, which is easy to read and parse. Before using an API, you usually need authentication, often through an API key, to prove who you are. You should also respect rate limits, which restrict how many requests you can make in a certain time. Finally, good error handling is essential: check status codes and prepare for failures so your application remains reliable."
 }
