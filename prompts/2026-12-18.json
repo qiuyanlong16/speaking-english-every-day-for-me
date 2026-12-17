@@ -1,5 +1,5 @@
 {
   "date": "2026-12-18",
-  "topic": "Writing Clean Code",
-  "text": "Writing clean code is an important skill for every programmer. Clean code is easy to read and understand, even for someone who did not write it. One key part of clean code is using clear naming conventions. Variables and functions should have names that explain what they do, so other people can follow the logic without guessing. Another important idea is keeping functions small and focused. Each function should do one job well instead of trying to do too many things at once. Finally, clean code is easier to maintain. When code is well organized and readable, it takes less time to find and fix problems, which saves time and reduces stress for the whole team."
+  "topic": "Understanding Git Branching",
+  "text": "Git is a version control system that helps teams manage their code. One of its most useful features is branching. A branch lets you work on new ideas without changing the main code. For example, when you start a new feature, you create a feature branch. You can make changes there safely while your teammates continue working on the main branch. When the feature is ready, you merge it back. Many teams use pull requests to review code before merging. This workflow keeps projects organised and reduces mistakes. Learning branching makes teamwork easier and helps every developer understand how changes move through a project."
 }

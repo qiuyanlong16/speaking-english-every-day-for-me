@@ -1,5 +1,5 @@
 {
   "date": "2027-01-01",
-  "topic": "Ethics in AI",
-  "text": "Artificial intelligence is becoming part of our daily lives, so we must think about ethics. One serious problem is bias: if AI learns from unfair data, it can make unfair decisions about people. To avoid this, developers should aim for fairness and treat everyone equally. Privacy is also important, because AI systems often collect personal information, and this data must be protected. In addition, transparency matters—people should understand how AI makes decisions. Finally, responsible AI development means companies and governments must follow clear rules and consider the effects of their technology on society. If we take these issues seriously, AI can help us while still respecting human values."
+  "topic": "Machine Learning Basics",
+  "text": "Machine learning is a way of teaching computers to learn from examples. In supervised learning, a model is trained using labelled training data, which means every example comes with the correct answer. During this process, the model looks for patterns and gradually improves. Once trained, it can make predictions on new, unseen data, such as guessing whether an email is spam or not. Accuracy measures how often these predictions are correct. A high accuracy usually means the model has learned well, but it also depends on the quality of the training data. Overall, machine learning helps computers solve problems without being programmed step by step."
 }

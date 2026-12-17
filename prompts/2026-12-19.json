@@ -1,5 +1,5 @@
 {
   "date": "2026-12-19",
-  "topic": "Debugging Strategies",
-  "text": "Debugging is a normal part of programming, and every developer needs good strategies to find problems. First, try to identify the bug clearly: when does it happen, and what exactly goes wrong? Then, use debugging tools such as breakpoints, step-by-step execution, or error messages to see what the program is really doing. A systematic approach helps you narrow down the cause instead of guessing. Start with the simplest possible test case and change one thing at a time. Finally, keep good logging in your code. Clear log messages can show you where the program fails and make future bugs easier to find."
+  "topic": "Writing Clean Code",
+  "text": "Writing clean code is an important skill for every programmer. Clean code is easy to read and understand, even for people who did not write it. One key habit is using clear naming conventions. Choose names that describe what a variable or function does, such as \"totalPrice\" instead of \"x\". Another important idea is to keep functions small and focused. Each function should do one job well. This makes the code easier to test and change. Clean code is also easier to maintain. When problems appear, developers can find and fix them quickly. In short, readable code saves time and reduces mistakes for the whole team."
 }

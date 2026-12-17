@@ -1,5 +1,5 @@
 {
   "date": "2026-12-26",
-  "topic": "Mobile App Development",
-  "text": "Mobile app development has become an important skill in today's digital world. When developers build an app, they must think carefully about responsive design, which means the app should look good and work well on different screen sizes. They also need to choose between native development, which is built for one platform only, and cross-platform development, which works on both iOS and Android. After the app is finished, it must be published on app stores, where users can download it. Finally, performance matters a lot, because users expect apps to load quickly and run smoothly. A slow app will soon be deleted."
+  "topic": "Working with APIs",
+  "text": "Working with APIs is an important skill for modern developers. When you use an API, your program sends HTTP requests to a server, usually using GET to fetch data or POST to send it. Most APIs return data in JSON format, which is easy to read and parse. Before you can access an API, you often need authentication, such as an API key, to prove who you are. You should also respect rate limits, because servers may block you if you send too many requests too quickly. Finally, good error handling is essential: check status codes and use try-catch blocks so your program can respond gracefully when something goes wrong."
 }

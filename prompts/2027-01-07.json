@@ -1,5 +1,5 @@
 {
   "date": "2027-01-07",
-  "topic": "Managing a Team",
-  "text": "Managing a team is a challenging but rewarding job. To succeed, a manager must communicate clearly so that everyone understands their goals and responsibilities. Good delegation is also important, because it allows team members to use their skills and feel trusted. Regular feedback helps people improve and shows that their work is valued. Motivation matters too, since a team that feels supported and appreciated will work harder. Finally, when disagreements happen, a manager should listen to both sides and find a fair solution. By combining clear communication, smart delegation, useful feedback, strong motivation and calm conflict resolution, a manager can build a happy, productive team."
+  "topic": "Agile Methodology",
+  "text": "Agile is a way of managing projects, especially in software development, that focuses on flexibility and teamwork. Instead of planning everything at the beginning, Agile uses iterative development: the work is divided into short periods called sprints, usually lasting two to four weeks. At the start, the team creates a backlog, a list of tasks to be completed, often written as user stories that describe what users need. Every day, the team holds a short meeting called a standup to discuss progress and problems. After each sprint, the team reviews the results and decides what to improve, which makes the process faster and more effective."
 }

@@ -1,5 +1,5 @@
 {
   "date": "2026-12-24",
-  "topic": "Understanding Databases",
-  "text": "Understanding databases is an important skill for anyone working with data. A database stores information so that it can be easily searched and updated. Relational databases use SQL and organise data into tables with rows and columns. You can write queries to ask specific questions, such as finding all customers from one city. NoSQL databases are more flexible and do not always use tables. Data modelling helps you plan the structure of your database before you build it. Indexes make searches much faster, especially when a table contains a lot of records. Choosing the right type of database depends on your needs."
+  "topic": "Code Refactoring",
+  "text": "Code refactoring is the process of improving the structure of existing code without changing what it does. The main goal is to make the code easier to read and understand, so that other developers can work with it more easily. Refactoring is not about adding new features or fixing bugs; the program should behave exactly the same before and after. Good refactoring often involves removing repetition, giving variables clearer names, and breaking large functions into smaller ones. It is also an important way to reduce technical debt, which builds up when quick solutions are chosen instead of clean ones. Regular refactoring keeps a project healthy and easier to maintain over time."
 }
