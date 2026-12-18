@@ -1,5 +1,5 @@
 {
   "date": "2026-12-21",
-  "topic": "API Design Best Practices",
-  "text": "When you design a REST API, good planning makes it easier for other developers to use. Start with clear endpoints that show what each resource is, for example /users or /orders. Use the right HTTP methods, such as GET to read data and POST to create it. Always return proper status codes like 200 for success and 404 when something is not found. Good documentation is essential because it explains every endpoint and helps people avoid mistakes. Finally, plan for versioning from the beginning, for example /api/v1/, so future changes do not break existing users. These simple practices make your API reliable and professional."
+  "topic": "Debugging Strategies",
+  "text": "Debugging is an essential skill for every programmer. When your program does not work as expected, the first step is identifying the bug. This means finding out exactly where and why the problem happens. Fortunately, there are many debugging tools that can help you, such as breakpoints and step-by-step execution. However, tools alone are not enough. You also need a systematic approach: reproduce the problem, form a hypothesis, test it, and fix one issue at a time. Another useful technique is logging. By adding log messages to your code, you can see what the program is doing and track down errors more easily. With patience and a clear plan, most bugs can be solved."
 }
