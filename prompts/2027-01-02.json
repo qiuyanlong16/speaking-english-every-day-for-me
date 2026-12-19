@@ -1,5 +1,5 @@
 {
   "date": "2027-01-02",
-  "topic": "Machine Learning Basics",
-  "text": "Machine learning is a way for computers to learn from data without being programmed for every task. In supervised learning, a model is trained using examples where the correct answers are already known. This training data teaches the model to recognise patterns. After training, the model can make predictions about new information it has never seen before. For example, a model trained on thousands of emails can predict whether a new message is spam or not. The model's accuracy shows how often its predictions are correct. The more good training data a model receives, the more reliable its predictions usually become."
+  "topic": "AI in the Workplace",
+  "text": "Artificial intelligence is changing the workplace in many ways. First, automation now handles repetitive tasks such as data entry and scheduling, which saves workers time and reduces mistakes. Second, productivity tools like smart calendars and writing assistants help employees organise their work and communicate more effectively. Third, human–AI collaboration is becoming normal: instead of replacing people, AI supports them by offering suggestions and quick information, while humans make the final decisions. However, these changes also affect jobs. Some roles may disappear or become smaller, and new skills will be needed. Workers should be ready to learn and adapt, because the future of work will combine human judgement with intelligent machines."
 }

@@ -1,5 +1,5 @@
 {
   "date": "2026-12-22",
-  "topic": "API Design Best Practices",
-  "text": "When designing a REST API, following good practices makes your service easier to use and maintain. First, use clear and consistent endpoints that represent resources, such as /users or /orders, and rely on standard HTTP methods like GET, POST, PUT, and DELETE. Always return proper status codes—200 for success, 201 for creation, 404 when something is missing, and 400 for bad requests—so clients understand what happened. Good documentation is equally important: describe every endpoint, its parameters, and example responses. Finally, plan for change through versioning, for example by including /v1/ in your URLs. This way, you can improve the API without breaking existing applications that depend on it."
+  "topic": "Debugging Strategies",
+  "text": "Debugging is a normal part of programming, and having good strategies makes the process much easier. First, you need to identify the bug clearly: what is happening, and what did you expect to happen? Once you know the symptoms, you can use debugging tools to find the cause. For example, a debugger lets you pause your program and check the value of variables at any point. It is also important to follow a systematic approach instead of guessing randomly. Change one thing at a time and test it. Finally, logging is one of the most useful methods. By adding log messages in your code, you can see exactly where the problem starts and how the program flow behaves."
 }
