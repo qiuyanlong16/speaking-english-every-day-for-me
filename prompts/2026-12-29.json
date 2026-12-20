@@ -1,5 +1,5 @@
 {
   "date": "2026-12-29",
-  "topic": "Mobile App Development",
-  "text": "Mobile app development has become an important field for companies that want to reach customers quickly. Before building an app, developers must choose between native development, which gives the best performance but costs more, and cross-platform solutions, which save time and money by sharing one codebase. Responsive design is also essential, because users expect the app to look good on phones and tablets of different sizes. Once the app is ready, it must pass review before it appears in app stores, so testing and performance checks matter. A slow, crashing app loses users fast, so developers should keep it lightweight and test it regularly on real devices."
+  "topic": "Working with APIs",
+  "text": "Working with APIs is an essential skill for modern developers. An API allows your program to communicate with another service by sending HTTP requests. When you make a request, the server usually responds with data in JSON format, which is easy to read and work with. However, before you can access the data, you often need authentication, such as an API key, to prove who you are. You should also respect rate limits, which control how many requests you can make in a certain time. Finally, good error handling is important: always check the response status and handle problems gracefully, so your application stays reliable."
 }

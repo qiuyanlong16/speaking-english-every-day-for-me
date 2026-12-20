@@ -1,5 +1,5 @@
 {
   "date": "2026-12-28",
-  "topic": "Working with APIs",
-  "text": "When you work with an API, your program sends HTTP requests to a server and receives data in return. Most APIs return information in JSON format, which is a common way to structure data. Before you can access the data, you usually need authentication, such as an API key, to prove who you are. It is also important to respect rate limits, because servers usually allow only a limited number of requests per minute. Finally, always include error handling in your code. No matter how carefully you plan, requests can fail, so your program should check the status code and deal with problems gracefully."
+  "topic": "Understanding Databases",
+  "text": "Databases are essential tools for storing and organising information. There are two main types: SQL and NoSQL. SQL databases store data in tables, which look like spreadsheets with rows and columns. They use a language called SQL to run queries, which are requests for specific information. NoSQL databases are more flexible and store data in different formats, such as documents. Data modeling is the process of planning how data will be organised before you build a database. It helps you decide which tables you need and how they connect. Indexes are also important because they make queries much faster, especially when a database contains a lot of information."
 }
