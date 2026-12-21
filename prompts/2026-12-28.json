@@ -1,5 +1,5 @@
 {
   "date": "2026-12-28",
-  "topic": "Understanding Databases",
-  "text": "Databases are essential tools for storing and organising information. There are two main types: SQL and NoSQL. SQL databases store data in tables, which look like spreadsheets with rows and columns. They use a language called SQL to run queries, which are requests for specific information. NoSQL databases are more flexible and store data in different formats, such as documents. Data modeling is the process of planning how data will be organised before you build a database. It helps you decide which tables you need and how they connect. Indexes are also important because they make queries much faster, especially when a database contains a lot of information."
+  "topic": "Code Refactoring",
+  "text": "Code refactoring is an important practice in software development. It means improving the structure of existing code without changing what the program does. The main goal is to make code easier to read and understand, so that other developers can work with it more easily. Refactoring also helps reduce technical debt, which is the extra work that builds up when code is written quickly or poorly. By regularly cleaning up and reorganizing code, teams can avoid bigger problems in the future. Remember that refactoring should never change the behavior of the software—users should not notice any difference. Good refactoring leads to cleaner, safer, and more maintainable code."
 }

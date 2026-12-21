@@ -1,5 +1,5 @@
 {
   "date": "2026-12-21",
-  "topic": "Understanding Git Branching",
-  "text": "Git branching is an important part of modern version control workflows. In Git, a branch lets you work on changes separately from the main code. For example, when you start a new task, you can create a feature branch so that your work does not affect the main project. When the feature is ready, you merge it back into the main branch. Before merging, teams often open a pull request to review the changes and discuss them with colleagues. This workflow keeps the project stable while allowing several developers to work at the same time. By using branches carefully, teams can reduce mistakes and make collaboration much easier."
+  "topic": "The Importance of Code Reviews",
+  "text": "Code reviews are an essential part of modern software development. When developers review each other's code before it is merged, they can catch bugs early, which saves time and money later. Reviews also encourage knowledge sharing, because team members learn how different parts of the project work and discover new techniques from their colleagues. In addition, regular code reviews improve overall team quality: everyone follows the same standards, and mistakes are corrected before they reach users. Although reviews take extra effort, they are a valuable investment in better software and a stronger, more collaborative team."
 }
