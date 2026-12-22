@@ -1,5 +1,5 @@
 {
   "date": "2027-01-05",
-  "topic": "Machine Learning Basics",
-  "text": "Machine learning is a way for computers to learn from data without being told every rule. In supervised learning, we give the computer lots of training data, such as examples with correct answers already attached. The computer uses this data to build a model, which is like a set of rules it has discovered. After training, we can show the model new examples, and it makes predictions about them. We then compare these predictions with the real answers to check how well the model works. This measurement is called accuracy. A high accuracy means the model is good at its job, while low accuracy shows it needs more or better training data."
+  "topic": "AI in the Workplace",
+  "text": "Artificial intelligence is changing the workplace in many ways. One of the biggest changes is automation. Machines can now do repetitive tasks, such as sorting emails or entering data. This saves workers time and reduces mistakes. AI also offers powerful productivity tools, like smart calendars and writing assistants, which help people finish their work faster. However, AI does not replace workers completely; instead, it supports human-AI collaboration. People bring creativity and judgement, while AI handles routine jobs. These changes mean that many jobs are developing, and workers need new skills. Learning how to work with AI will be important for everyone in the future."
 }

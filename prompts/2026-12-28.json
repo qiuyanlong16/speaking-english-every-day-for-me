@@ -1,5 +1,5 @@
 {
   "date": "2026-12-28",
-  "topic": "Code Refactoring",
-  "text": "Code refactoring is an important practice in software development. It means improving the structure of existing code without changing what the program does. The main goal is to make code easier to read and understand, so that other developers can work with it more easily. Refactoring also helps reduce technical debt, which is the extra work that builds up when code is written quickly or poorly. By regularly cleaning up and reorganizing code, teams can avoid bigger problems in the future. Remember that refactoring should never change the behavior of the software—users should not notice any difference. Good refactoring leads to cleaner, safer, and more maintainable code."
+  "topic": "Continuous Integration",
+  "text": "Continuous integration, or CI, is a common practice in modern software development. When developers finish writing code, they upload it to a shared repository. Every time this happens, the CI system automatically starts a new build of the project. It then runs a series of tests to check that everything still works correctly. The main goal is to catch issues early, while the code is still fresh and easy to fix. Teams often use CI pipelines, which are sets of steps that run one after another, such as building, testing, and reporting results. This saves time and helps keep the software reliable."
 }

@@ -1,5 +1,5 @@
 {
   "date": "2026-12-30",
-  "topic": "Working with APIs",
-  "text": "Working with APIs is an essential skill for modern developers. An API allows your program to communicate with another service by sending HTTP requests, such as GET to retrieve data or POST to send it. Most APIs return data in JSON format, which is easy to read and parse. Before you can access an API, you usually need authentication, often in the form of an API key, to prove who you are. Keep in mind that APIs have rate limits, meaning you can only send a certain number of requests within a period. Finally, good error handling is crucial, so your program responds properly when something goes wrong, such as a failed request or an invalid response."
+  "topic": "Understanding Databases",
+  "text": "Databases are essential tools for storing and organising information. There are two main types: SQL and NoSQL. SQL databases store data in tables, which are made up of rows and columns. You use queries to ask questions and retrieve specific information. NoSQL databases are more flexible and are useful for large amounts of unstructured data. Good data modeling helps you plan how information is organised before you build your database. Indexes make searches much faster by helping the database find data quickly. Understanding these ideas will help you choose the right database for your project."
 }
