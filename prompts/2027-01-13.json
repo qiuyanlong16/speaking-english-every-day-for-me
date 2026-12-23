@@ -1,5 +1,5 @@
 {
   "date": "2027-01-13",
-  "topic": "Managing a Team",
-  "text": "Managing a team is a challenging but rewarding responsibility. Good communication is the foundation of any successful team. As a leader, you should hold regular meetings and make sure everyone understands their role. Delegation is also important: trust your team members and give them tasks that match their skills. Don't forget to give feedback regularly—both praise and helpful suggestions. Motivating your team means recognising their hard work and creating a positive environment. Finally, when conflicts arise, deal with them quickly and fairly. Listen to everyone's point of view before making a decision. With the right approach, your team can work together effectively and achieve great results."
+  "topic": "Agile Methodology",
+  "text": "Agile methodology is a popular way of managing projects, especially in software development. Instead of planning everything at the beginning, teams work in short cycles called sprints, which usually last two to four weeks. At the start of each sprint, the team chooses items from the backlog, a list of tasks and user stories that describe what users need. Every day, team members hold short standups to discuss progress and problems. This iterative development allows teams to test their work, get feedback, and improve the product step by step. As a result, Agile helps teams respond quickly to change and deliver value sooner."
 }

@@ -1,5 +1,5 @@
 {
   "date": "2026-12-27",
-  "topic": "The Role of Testing",
-  "text": "Testing is an important part of modern software development. Developers write unit tests to check that small pieces of code, such as individual functions, work correctly on their own. Integration tests then make sure that these different parts work well together as a complete system. Many teams also use test-driven development, which means writing tests before writing the actual code. This approach helps programmers think carefully about what the software should do and keeps the design simple and clear. Good tests give developers confidence. When they make changes or add new features, they know quickly if something has gone wrong. As a result, teams can improve their software faster while keeping it reliable and safe."
+  "topic": "API Design Best Practices",
+  "text": "Good API design makes software easier to use and maintain. REST APIs are a popular choice because they use simple HTTP methods like GET, POST, and PUT. Each endpoint should have a clear, meaningful name that shows what resource it represents. Always return the correct status codes—for example, 200 for success and 404 when something is not found. Good documentation is essential, so developers can understand how to use your API without guessing. Finally, versioning helps you improve the API without breaking existing users. By following these practices, you create APIs that are reliable, easy to understand, and ready to grow."
 }
