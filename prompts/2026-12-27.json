@@ -1,5 +1,5 @@
 {
   "date": "2026-12-27",
-  "topic": "API Design Best Practices",
-  "text": "Good API design makes software easier to use and maintain. REST APIs are a popular choice because they use simple HTTP methods like GET, POST, and PUT. Each endpoint should have a clear, meaningful name that shows what resource it represents. Always return the correct status codes—for example, 200 for success and 404 when something is not found. Good documentation is essential, so developers can understand how to use your API without guessing. Finally, versioning helps you improve the API without breaking existing users. By following these practices, you create APIs that are reliable, easy to understand, and ready to grow."
+  "topic": "Debugging Strategies",
+  "text": "Debugging is an important skill for every programmer. When a program does not work correctly, the first step is to identify the bug. You should read the error messages carefully and try to understand what the code is doing. There are many debugging tools that can help you, such as breakpoints, which let you stop the program and check the values of variables. A systematic approach is also very useful: change one thing at a time and test it, so you always know what caused the problem. Finally, logging is a great habit. By writing messages into a log file, you can follow what happens while the program runs and find mistakes more easily."
 }

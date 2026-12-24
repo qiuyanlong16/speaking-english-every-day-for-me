@@ -1,5 +1,5 @@
 {
   "date": "2027-01-04",
-  "topic": "What Is Artificial Intelligence",
-  "text": "Artificial intelligence, or AI, is the ability of computers to think and learn like humans. Instead of following only fixed rules, AI systems can analyse information, make decisions, and improve over time. Machine learning is a key part of AI: computers learn from data and find patterns without being told exactly what to do. Deep learning goes further, using large neural networks to solve complex problems such as recognising faces or understanding speech. AI is already part of our daily lives. It helps us choose films on streaming services, suggests routes on maps, translates languages, and even answers questions in chatbots. Today, AI is changing how we work, study, and communicate."
+  "topic": "Security in Web Development",
+  "text": "Security is a vital part of web development. When you build a website, you must protect both the site and its users. First, use HTTPS to encrypt data between the browser and the server, so passwords and personal information cannot be read by attackers. Second, strong authentication helps confirm that users are who they say they are. Third, always validate input, because users can enter dangerous data that may damage your system. Many common vulnerabilities, such as SQL injection and cross-site scripting, happen when developers trust user input without checking it. By combining HTTPS, careful authentication, and input validation, you can reduce these risks and make your website much safer."
 }

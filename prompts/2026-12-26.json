@@ -1,5 +1,5 @@
 {
   "date": "2026-12-26",
-  "topic": "Debugging Strategies",
-  "text": "Debugging is an important skill for every programmer. When a program does not work correctly, the first step is to identify the bug. This means finding out exactly where and why the problem happens. Programmers often use debugging tools, such as breakpoints and step-by-step execution, to examine the code closely. However, tools alone are not enough. A systematic approach works better: reproduce the problem, form a hypothesis, test it, and repeat until you find the cause. Logging is also very useful, because it records what the program is doing and helps you see where things go wrong. With patience and careful thinking, most bugs can be found and fixed."
+  "topic": "Writing Clean Code",
+  "text": "Writing clean code is an important skill for every programmer. Clean code is easy to read and understand, even for someone who did not write it. One key part of clean code is following clear naming conventions. For example, variable and function names should describe what they do, so other developers can understand them quickly. Another important idea is writing small, focused functions. Each function should do one job well instead of trying to do everything at once. This makes the code simpler and easier to test. Finally, clean code is much easier to maintain. When problems appear, developers can find and fix them faster, which saves time and reduces mistakes."
 }
