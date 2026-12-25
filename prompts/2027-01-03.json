@@ -1,5 +1,5 @@
 {
   "date": "2027-01-03",
-  "topic": "Mobile App Development",
-  "text": "Mobile app development involves creating software for smartphones and tablets. A key part of the process is responsive design, which ensures the app works well on different screen sizes and devices. Developers must also choose between native and cross-platform approaches. Native apps are built for one platform, while cross-platform apps can run on several systems, saving time and money. After development, apps are usually published on app stores like Google Play or the App Store, where users can download them. Finally, performance matters a lot, because slow or buggy apps quickly lose users. Good developers test their apps carefully to make sure they run smoothly and respond quickly."
+  "topic": "Working with APIs",
+  "text": "Working with APIs is a useful skill for any developer. To get data from an API, your program sends an HTTP request, usually a GET request, to a specific URL. The server then responds, often with data in JSON format, which is easy to read and parse. Most APIs also require authentication, so you need an API key or token to prove who you are. Be careful with rate limits, because APIs usually allow only a certain number of requests per minute or hour. Finally, good error handling is essential: check status codes and response messages so your program can deal with problems gracefully instead of crashing."
 }
