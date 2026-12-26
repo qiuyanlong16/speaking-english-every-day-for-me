@@ -1,5 +1,5 @@
 {
   "date": "2027-01-11",
-  "topic": "Computer Vision",
-  "text": "Computer vision is a branch of artificial intelligence that helps computers understand images and videos. One important part of it is image recognition, which allows a computer to identify what is in a picture, such as a cat or a tree. Another key part is object detection, which not only finds objects but also shows where they are in the image. Computer vision has many useful applications in our daily lives. For example, it is used in self-driving cars, which need to recognize other vehicles, people and road signs to drive safely. It is also used in security cameras and medical imaging, making our lives safer and easier."
+  "topic": "Ethics in AI",
+  "text": "Ethics in AI is an important topic today. As artificial intelligence becomes part of our daily lives, we must think about how it affects people. One major concern is bias. If AI systems learn from unfair data, they can make unfair decisions about jobs, loans, or healthcare. Fairness means treating everyone equally, whatever their background. Privacy is also crucial: AI often collects personal information, so companies must protect it carefully. Transparency matters too, because people should understand how AI makes decisions, especially when those decisions affect their lives. Finally, responsible AI development means designers and companies should think about possible harms before releasing new technology. By working together, we can build AI that is fair, safe, and helpful for everyone."
 }

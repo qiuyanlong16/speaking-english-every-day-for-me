@@ -1,5 +1,5 @@
 {
   "date": "2026-12-29",
-  "topic": "API Design Best Practices",
-  "text": "REST APIs are a common way for applications to communicate with each other. When designing an API, you should use clear and simple endpoints that are easy to understand. For example, an endpoint like /users/123 should clearly refer to a specific user. Your API should also return the correct status codes, such as 200 for success or 404 when something is not found. Good documentation is essential because it helps developers understand how to use your API quickly. Finally, you should think about versioning from the beginning, for example by using /v1/ in your URLs. This way, you can make changes without breaking existing applications."
+  "topic": "Debugging Strategies",
+  "text": "Debugging is an essential skill for every programmer. When your program does not work as expected, the first step is identifying bugs by carefully reading the code and testing small parts of it. There are many debugging tools that can help, such as breakpoints, which let you pause the program and check the values of variables. A systematic approach is important: start from the simplest possible causes, form a hypothesis, and test it step by step instead of guessing randomly. Logging is also very useful, because well-placed log messages show what the program is doing while it runs. With patience and a clear method, most bugs can be found and fixed quickly."
 }
