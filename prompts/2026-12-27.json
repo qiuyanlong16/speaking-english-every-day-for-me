@@ -1,5 +1,5 @@
 {
   "date": "2026-12-27",
-  "topic": "Understanding Git Branching",
-  "text": "Git is a version control system that helps teams work together on code. Branching is one of its most useful features. A feature branch is a separate copy of the main project where you can develop a new feature or fix a bug without affecting the main code. Once your work is ready, you merge the branch back into the main code. On platforms like GitHub, a pull request lets others review your changes before they are approved. This version control workflow keeps projects safe and organised, allowing several people to work at the same time without confusion."
+  "topic": "The Importance of Code Reviews",
+  "text": "Code reviews are an essential part of modern software development. When developers review each other's code before it is merged, they can catch bugs early and fix problems before they reach users. This saves time and money, because errors found late are much harder to repair. Code reviews also encourage knowledge sharing: team members learn how others solve problems and understand different parts of the project. Finally, regular reviews improve overall team quality, since everyone follows the same standards and bad habits are corrected quickly. In short, code reviews make software more reliable and teams stronger."
 }

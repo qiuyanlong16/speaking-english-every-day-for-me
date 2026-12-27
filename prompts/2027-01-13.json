@@ -1,5 +1,5 @@
 {
   "date": "2027-01-13",
-  "topic": "Natural Language Processing",
-  "text": "Natural Language Processing, or NLP, is a field of computer science that helps machines understand human language. One of its main jobs is text understanding, which allows computers to find meaning in words and sentences. NLP also makes translation easier, so people can communicate across different languages quickly. Another useful application is sentiment analysis, which helps businesses discover whether customers feel positive or negative about a product. In addition, chatbots use NLP to answer questions and have simple conversations with users. Although NLP is still developing, it is already changing the way we live and work every day."
+  "topic": "Computer Vision",
+  "text": "Computer vision is a field of artificial intelligence that teaches computers to understand and process images. One important task is image recognition, where a computer can identify what is shown in a picture, such as a cat or a tree. Another key task is object detection, which not only finds objects in an image but also shows where they are. These technologies have many practical applications in our daily lives. For example, self-driving cars use computer vision to detect other cars, people, and road signs. Hospitals also use it to help doctors study medical images. Computer vision is changing the way we live and work."
 }

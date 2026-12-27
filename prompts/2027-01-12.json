@@ -1,5 +1,5 @@
 {
   "date": "2027-01-12",
-  "topic": "Computer Vision",
-  "text": "Computer vision is a field of artificial intelligence that helps computers understand images and videos. One important task is image recognition, which allows a computer to identify what is shown in a picture, such as a cat or a bicycle. Another task is object detection, where the computer finds and locates specific objects within an image, sometimes several at the same time. These technologies have many practical applications in everyday life. For example, doctors use them to study medical scans, and factories use them to check products for problems. Self-driving cars also depend on computer vision to recognise roads, signs, and other vehicles, which helps them drive safely."
+  "topic": "Ethics in AI",
+  "text": "Artificial intelligence is changing our world, but it also raises serious ethical questions. One major problem is bias: if the data used to train AI is unfair, the system may treat certain groups of people poorly. Fairness must therefore be built into AI from the beginning. Privacy is another concern, because AI systems often collect and analyse huge amounts of personal information. People need to know how their data is used and protected, so transparency is essential. Companies and governments should be open about how AI makes decisions. Finally, responsible AI development means involving experts from many fields, testing systems carefully, and making sure technology serves everyone, not just a powerful few."
 }
