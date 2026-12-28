@@ -1,5 +1,5 @@
 {
   "date": "2027-01-06",
-  "topic": "Mobile App Development",
-  "text": "Mobile app development is an exciting field that combines creativity and technical skill. When building an app, developers must consider responsive design, so the interface works well on different screen sizes. They also choose between native and cross-platform development: native apps are built for one platform, while cross-platform apps can run on several. After development, apps are published on app stores, where users can download and review them. Finally, performance matters a lot, because slow or crashing apps lose users quickly. Good planning helps developers create fast, reliable apps that people enjoy using every day."
+  "topic": "Working with APIs",
+  "text": "Working with APIs is an essential skill for modern developers. When your application needs data from another service, it sends HTTP requests to the API's server, usually using methods like GET or POST. The server responds with data, most often in JSON format, which is easy to read and parse. However, many APIs require authentication, so you must include a key or token with each request. You should also be aware of rate limits, which restrict how many requests you can make within a certain time. Finally, good error handling is crucial: always check status codes and prepare for failures so your application stays reliable."
 }

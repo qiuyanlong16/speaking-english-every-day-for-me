@@ -1,5 +1,5 @@
 {
   "date": "2026-12-31",
-  "topic": "API Design Best Practices",
-  "text": "REST APIs are a common way for software systems to communicate over the internet. Good API design starts with clear, logical endpoints that represent resources, such as /users or /orders. Each endpoint should use the correct HTTP methods and return appropriate status codes, for example 200 for success, 404 when something is not found, and 500 for server errors. Clear documentation helps developers understand how to use the API quickly and reduces mistakes. Finally, versioning is important so that changes do not break existing applications. A well-designed API is easy to use, reliable, and simple to maintain over time."
+  "topic": "Debugging Strategies",
+  "text": "Debugging is an essential skill for every programmer. When your code does not work as expected, the first step is identifying the bug. Try to reproduce the problem and understand exactly where it happens. Debugging tools, such as breakpoints and step-by-step execution, can help you inspect your program while it runs. However, a systematic approach is even more important than any single tool. Instead of changing random lines of code, form a clear hypothesis and test it carefully. Logging is also a powerful technique: by adding log messages at key points, you can see what your program is doing and find the source of errors more quickly."
 }
