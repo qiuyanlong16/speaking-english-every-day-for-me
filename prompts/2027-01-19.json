@@ -1,5 +1,5 @@
 {
   "date": "2027-01-19",
-  "topic": "Managing a Team",
-  "text": "Managing a team is not always easy, but good leadership makes a big difference. First, clear communication is essential. Team members should know their goals and understand what is expected of them. Second, a good manager delegates tasks wisely, giving each person work that suits their skills. This builds trust and saves time. Third, regular feedback helps people improve and feel valued. Motivation is also important: recognising effort and celebrating success keeps the team energetic. Finally, conflicts will happen in any group, so a manager must handle them calmly and fairly, listening to both sides. With good communication, trust and respect, any team can work well together and achieve great results."
+  "topic": "Agile Methodology",
+  "text": "Agile methodology is a popular way of managing projects, especially in software development. Instead of planning everything at the beginning, teams work in short cycles called sprints, usually lasting two to four weeks. Before each sprint, the team chooses tasks from the backlog, a list of features and fixes that need to be done. These tasks are often written as user stories, which describe what a user needs and why. Every day, team members meet for a short standup to share progress and discuss problems. This iterative development allows teams to test ideas early, get feedback, and improve the product step by step."
 }

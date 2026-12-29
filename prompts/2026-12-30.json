@@ -1,5 +1,5 @@
 {
   "date": "2026-12-30",
-  "topic": "Writing Clean Code",
-  "text": "Clean code is easy to read and understand. When you write code, use clear names for variables and functions so that other people can quickly see what they mean. Good naming conventions, such as using meaningful words instead of short letters, make your code much easier to follow. Keep functions small and focused on one task. This helps you and your team find and fix problems quickly. Clean code is also easier to maintain, because changes are simpler when the structure is clear. In short, writing clean code saves time, reduces mistakes, and makes working with others much more pleasant."
+  "topic": "Understanding Git Branching",
+  "text": "Git branching is an essential part of version control. A branch lets you work on new features without affecting the main codebase. For example, teams often create a feature branch to develop a single function or fix a bug. When the work is finished, the feature branch is merged back into the main branch. Before merging, developers usually open a pull request so others can review the changes and give feedback. This workflow keeps the project organized and reduces mistakes. By using feature branches, pull requests, and careful merging, teams can collaborate smoothly and maintain a clean, reliable codebase."
 }

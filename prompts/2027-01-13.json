@@ -1,5 +1,5 @@
 {
   "date": "2027-01-13",
-  "topic": "Ethics in AI",
-  "text": "Ethics in AI is becoming an important topic as artificial intelligence plays a larger role in our daily lives. One major concern is bias, because AI systems can learn unfair patterns from the data they are trained on. This makes fairness essential, so that everyone is treated equally and no group is disadvantaged. Privacy is another key issue, since AI often collects and processes large amounts of personal information. Transparency matters too: people should understand how AI makes decisions and be able to question them. Responsible AI development means considering these risks from the beginning, involving diverse voices, and making sure technology serves people rather than harming them."
+  "topic": "Machine Learning Basics",
+  "text": "Machine learning is a way for computers to learn from examples instead of following fixed instructions. In supervised learning, we give the computer training data, which is a set of examples with the correct answers. The computer uses this data to build a model, a kind of pattern that it can apply to new information. Once the model is ready, it can make predictions about things it has never seen before. For example, a model trained on emails marked as spam or not spam can later decide whether a new email is spam. We measure how good the model is by checking its accuracy, that is, how often its predictions are correct."
 }

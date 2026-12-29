@@ -1,5 +1,5 @@
 {
   "date": "2027-01-05",
-  "topic": "Understanding Databases",
-  "text": "Databases are an important part of modern technology. There are two main types: SQL and NoSQL. SQL databases store information in tables, which are made up of rows and columns. This structure makes them good for organized data. To get information from a database, you use queries, which are special commands. Data modeling is the process of planning how data is organized before you build the database. It helps you decide which tables you need and how they connect. Indexes are also useful because they help the database find information faster. In short, understanding these basic ideas will help you work with data more efficiently."
+  "topic": "Code Refactoring",
+  "text": "Code refactoring is the process of improving the structure of existing code without changing what it does. The main goal is to make the code easier to read and understand, so that other developers can work with it more easily in the future. Refactoring does not add new features or fix bugs; the program should behave exactly the same before and after. Good refactoring often means giving variables clearer names, breaking long functions into smaller ones, and removing repeated code. It is also an important way to reduce technical debt, which builds up when quick solutions are chosen instead of clean ones. Although refactoring takes time, it saves much more time later."
 }

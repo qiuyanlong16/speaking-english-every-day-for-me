@@ -1,5 +1,5 @@
 {
   "date": "2026-12-29",
-  "topic": "Understanding Git Branching",
-  "text": "Understanding Git branching is an important skill for modern software development. A branch is like a separate copy of your project where you can work safely without affecting the main code. Teams usually create feature branches to develop new features or fix bugs. When the work is finished, the branch is merged back into the main branch. Before merging, developers often open a pull request so others can review the changes and give feedback. This creates a clear version control workflow that helps teams collaborate, avoid conflicts, and keep the main project stable while new ideas are tested."
+  "topic": "The Importance of Code Reviews",
+  "text": "Code reviews are an important part of software development. When developers review each other's code before it is added to a project, they can catch bugs early, which saves time and money later. Reviews also help with knowledge sharing: team members learn how different parts of the system work and discover new techniques from their colleagues. In addition, regular code reviews improve team quality, because everyone follows the same standards and bad habits are corrected quickly. A good review is not about finding fault; it is about helping each other and making the product better. Teams that review code together usually build stronger, more reliable software."
 }
