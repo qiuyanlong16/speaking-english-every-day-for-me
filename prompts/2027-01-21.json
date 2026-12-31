@@ -1,5 +1,5 @@
 {
   "date": "2027-01-21",
-  "topic": "Managing a Team",
-  "text": "Managing a team is an important skill in any workplace. First, good communication keeps everyone informed about goals and progress. A manager should also learn to delegate tasks, because sharing work helps the team grow and saves time. Giving regular feedback is just as important, as it shows people what they are doing well and where they can improve. Motivation keeps the team positive, so managers should recognise hard work and celebrate success. Finally, conflict resolution is part of the job; when disagreements appear, a good manager listens to both sides and finds a fair solution. With these skills, a team can work together effectively and enjoy their work."
+  "topic": "Agile Methodology",
+  "text": "Agile is a popular way of managing projects, especially in software development. Instead of planning everything at the start, teams work in short cycles called sprints, usually lasting two to four weeks. At the beginning of each sprint, the team chooses the most important items from the backlog, which is a list of tasks and ideas. These items are often written as user stories, short descriptions of what a customer needs. Every day, the team holds a quick standup meeting to discuss progress and problems. This iterative development allows teams to review their work regularly, learn from feedback, and improve the product step by step."
 }
