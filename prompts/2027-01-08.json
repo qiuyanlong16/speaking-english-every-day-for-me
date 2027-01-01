@@ -1,5 +1,5 @@
 {
   "date": "2027-01-08",
-  "topic": "Understanding Databases",
-  "text": "Databases help us store and organize information. There are two main types: SQL and NoSQL. SQL databases store data in tables, like a spreadsheet with rows and columns. NoSQL databases are more flexible and store data in other ways, such as documents. To get information from a database, we write queries. Data modeling is the process of planning how data will be organized before we build the database. Indexes help make queries faster by allowing the computer to find data without reading every row. Good design and indexes are important for a fast, reliable database."
+  "topic": "Code Refactoring",
+  "text": "Code refactoring is the process of improving the structure of existing code without changing what the program does. Developers often refactor to make their code easier to read. Clean, well-organized code is simpler to understand, test, and maintain. Refactoring also helps reduce technical debt, which is the extra work that builds up when code is written quickly or poorly. Although refactoring takes time, it is a worthwhile investment. It prevents small problems from becoming big ones and makes future changes faster and safer. In short, refactoring keeps software healthy and helps teams work more efficiently over time."
 }

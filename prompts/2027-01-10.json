@@ -1,5 +1,5 @@
 {
   "date": "2027-01-10",
-  "topic": "Mobile App Development",
-  "text": "Mobile app development is the process of creating software for smartphones and tablets. One important part is responsive design, which means the app works well on screens of different sizes. Developers also choose between native apps, built separately for each system, and cross-platform apps, which share one codebase across platforms. After building an app, developers publish it on app stores like Google Play or the App Store, where users can download it. Performance is also key: users expect apps to load quickly and run smoothly, so developers must test carefully and fix problems before release."
+  "topic": "Working with APIs",
+  "text": "Working with APIs is an essential skill for modern developers. Most APIs communicate through HTTP requests, where your application sends a request to a server and receives a response. The data usually comes back in JSON format, which is easy to read and parse. Before you can use many APIs, you need authentication, such as an API key, to prove who you are. It is also important to respect rate limits, because servers often restrict how many requests you can make within a certain time. Finally, good error handling helps your application stay stable. Always check status codes and prepare for network failures so your users get clear messages instead of crashes."
 }

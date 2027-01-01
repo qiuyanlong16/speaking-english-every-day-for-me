@@ -1,5 +1,5 @@
 {
   "date": "2027-01-22",
-  "topic": "Managing a Team",
-  "text": "Managing a team is not easy, but several skills can help. First, good communication is essential. A manager should listen to team members and explain tasks clearly so that everyone understands the goals. Second, delegation matters. You cannot do everything yourself, so give people responsibilities that suit their strengths. Third, regular feedback helps the team improve and feel valued. Motivation is also important: praise good work and support people when they struggle. Finally, conflicts will happen, so deal with them calmly and fairly, listening to both sides before making a decision. With these skills, any manager can build a strong and successful team."
+  "topic": "Agile Methodology",
+  "text": "Agile methodology is a modern way of managing projects, especially in software development. Instead of planning everything at the beginning, teams work in short periods called sprints. Each sprint usually lasts one to four weeks. Before work starts, the team creates a backlog, which is a list of tasks and ideas. These tasks are often written as user stories, which describe what a customer needs. Every day, team members meet for a quick standup to share progress and problems. This iterative development approach helps teams deliver working products early and improve them step by step based on feedback."
 }
