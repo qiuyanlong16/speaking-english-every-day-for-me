@@ -1,5 +1,5 @@
 {
   "date": "2027-01-23",
-  "topic": "Managing a Team",
-  "text": "Managing a team is not easy, but with the right approach, a manager can help a group work well together. First, good communication is essential. Team members need to know what is expected of them, and they should feel comfortable asking questions. Second, a manager should delegate tasks wisely by giving each person work that matches their skills. This builds trust and saves time. Regular feedback is also important, both to praise good work and to correct mistakes politely. Motivation matters too—recognising effort can increase confidence. Finally, when conflicts appear, a good manager listens to everyone and finds a fair solution."
+  "topic": "Agile Methodology",
+  "text": "Agile is a modern way of developing software that focuses on flexibility and teamwork. Instead of planning everything at the start, teams work in short cycles called sprints, usually lasting two to four weeks. Before each sprint, the team chooses user stories from a backlog, which is a list of tasks and features. During the sprint, they hold daily standups—short meetings where everyone shares progress and problems. This iterative development means the product grows step by step, and the team can quickly respond to changes. Agile helps teams deliver useful software regularly and keep customers happy."
 }
